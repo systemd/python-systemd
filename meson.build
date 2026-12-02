@@ -51,7 +51,7 @@ output_dir = meson.current_build_dir() / 'html'
 doc_target = custom_target('html',
         output: 'html',
         input: files('docs/conf.py',
-                     'docs/daemon.rst', 'docs/id128.rst',
+                     'docs/daemon.rst', 'docs/id128.rst', 'docs/imds.rst',
                      'docs/journal.rst', 'docs/login.rst',
                      'docs/layout.html', 'docs/default.css'),
         command: [sphinx_build, '-b', 'html', sphinx_args, input_dir, output_dir],
