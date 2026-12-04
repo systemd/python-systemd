@@ -17,6 +17,7 @@ Contents:
    id128
    daemon
    login
+   imds
 
 Links
 =====

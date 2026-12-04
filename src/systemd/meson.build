@@ -50,6 +50,7 @@ py_files = files(
         '__init__.py',
         'journal.py',
         'daemon.py',
+        'imds.py',
 )
 
 python.install_sources(py_files, subdir: 'systemd')
@@ -64,6 +65,7 @@ python.install_sources(
         'test/test_journal.py',
         'test/test_login.py',
         'test/test_id128.py',
+        'test/test_imds.py',
         subdir: 'systemd/test',
 )
 
